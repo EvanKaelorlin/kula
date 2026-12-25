@@ -395,3 +395,9 @@ Kula is built for privacy-conscious infrastructure. It is a completely self-cont
 [metrics]: https://github.com/c0m4r/kula/blob/main/docs/dev/14-adding-metrics.md
 [packaging]: https://github.com/c0m4r/kula/blob/main/docs/dev/15-packaging.md
 [contributing]: https://github.com/c0m4r/kula/blob/main/docs/dev/16-contributing.md
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
